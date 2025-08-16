@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Face Attendance – Check-in</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <h1>เช็กชื่อเข้างานด้วยสแกนใบหน้า</h1>
+<button id="checkInBtn">📥 เข้างาน</button>
+<button id="checkOutBtn">📤 ออกงาน</button>
+
+    <!-- ปุ่มลงทะเบียนพนักงาน -->
+    <button id="registerBtn">ลงทะเบียนพนักงาน</button>
+
+    <script>
+        // ให้ปุ่มไปหน้า register.html
+        document.getElementById("registerBtn").addEventListener("click", () => {
+            window.location.href = "register.html";
+        });
+    </script>
+
+    <video id="scanVideo" autoplay muted playsinline width="640" height="480"
+        style="display:none; transform: scaleX(-1);"></video>
+
+    <div id="matchBox" class="hidden">
+        <p>ชื่อ: <span id="mName"></span></p>
+        <p>รหัส: <span id="mId"></span></p>
+        <p>เวลา: <span id="mTime"></span></p>
+        <button id="confirmBtn">ยืนยันเช็คชื่อ</button>
+    </div>
+
+    <p id="scanStatus"></p>
+    <button id="rescanBtn" class="hidden">สแกนใหม่</button>
+
+    <!-- Firebase & face-api -->
+    <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-firestore-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-storage-compat.js"></script>
+
+    <!-- เปลี่ยนจาก CDN มาใช้ไฟล์ในเครื่องแทน -->
+    <script src="face-api.js"></script>
+
+    <!-- โค้ดของคุณเอง -->
+    <script src="firebase-config.js"></script>
+    <script src="face-utils.js"></script>
+    <script src="scan.js"></script>
+</body>
+
+</html>

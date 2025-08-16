@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <title>Attendance History</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>ประวัติการเช็กชื่อ</h1>
+  <table id="histTable">
+    <thead>
+      <tr>
+        <th>วันที่</th><th>เวลา</th><th>Employee ID</th><th>ชื่อ</th><th>ประเภท</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <!-- Firebase -->
+  <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-firestore-compat.js"></script>
+  <script src="firebase-config.js"></script>
+  <script src="history.js"></script>
+</body>
+</html>

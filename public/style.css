@@ -1,0 +1,114 @@
+/* ===============================
+   GENERAL STYLES
+================================= */
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column; /* เรียงเป็นแนวตั้ง */
+    justify-content: center; /* จัดตรงกลางแนวตั้ง */
+    align-items: center;     /* จัดตรงกลางแนวนอน */
+    min-height: 100vh;       /* ให้สูงเท่าหน้าจอ */
+    background-color: #f1f5f9; /* สีพื้นหลังอ่อน ๆ */
+    font-family: "Prompt", sans-serif;
+}
+
+/* ===============================
+   HEADER
+================================= */
+h1 {
+    color: #4a90e2;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+/* ===============================
+   BUTTONS
+================================= */
+button {
+    background-color: #4a90e2;
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    margin: 10px 0;
+    border-radius: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+    width: 80%;
+    max-width: 300px;
+    transition: all 0.2s ease-in-out;
+}
+
+button:hover {
+    background-color: #357ABD;
+}
+
+/* ===============================
+   VIDEO
+================================= */
+#scanVideo {
+    width: 90%;
+    max-width: 400px;
+    height: auto;
+    border: 3px solid #4a90e2;
+    border-radius: 12px;
+    margin: 20px 0;
+    transform: scaleX(-1); /* mirror effect */
+}
+
+/* ===============================
+   MATCH BOX
+================================= */
+#matchBox {
+    background-color: #fff;
+    display: inline-block;
+    padding: 15px 25px;
+    border-radius: 12px;
+    margin-top: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 90%;
+    max-width: 350px;
+}
+
+#matchBox p {
+    font-size: 1rem;
+    margin: 8px 0;
+}
+
+#matchBox button {
+    margin-top: 10px;
+    width: 60%;
+}
+
+/* ===============================
+   STATUS MESSAGE
+================================= */
+#scanStatus {
+    font-size: 1rem;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* ===============================
+   HIDDEN ELEMENTS
+================================= */
+.hidden {
+    display: none;
+}
+
+/* ===============================
+   RESPONSIVE
+================================= */
+@media (min-width: 768px) {
+    h1 {
+        font-size: 2rem;
+    }
+    button {
+        font-size: 1.1rem;
+        padding: 14px 24px;
+    }
+    #matchBox {
+        width: 60%;
+    }
+}

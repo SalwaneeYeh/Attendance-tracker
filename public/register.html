@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <title>Register Employee</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>ลงทะเบียนพนักงาน</h1>
+
+  <form id="regForm">
+    <input id="empName" placeholder="ชื่อพนักงาน" required />
+    <input id="empId" placeholder="Employee ID" required />
+    <button type="submit">บันทึกใบหน้า (3 ช็อต)</button>
+
+    <button id="indexBtn">เริ่มการสแกนเข้างาน</button>
+    <script>
+        // ให้ปุ่มไปหน้า register.html
+        document.getElementById("indexBtn").addEventListener("click", () => {
+            window.location.href = "index.html";
+        });
+    </script>
+
+  </form>
+  </form>
+
+  <video id="regVideo" autoplay muted playsinline width="480" height="360"></video>
+  <p id="regStatus"></p>
+
+  <!-- Firebase & face-api -->
+<!-- ใน register.html, ภายในแท็ก <body> -->
+<!-- Firebase SDKs -->
+<script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-firestore-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-storage-compat.js"></script>
+
+<!-- เปลี่ยนจาก CDN มาใช้ไฟล์ในเครื่องแทน -->
+<script src="face-api.js"></script>
+
+<!-- โค้ดของคุณเอง -->
+<script src="firebase-config.js"></script>
+<script src="face-utils.js"></script>
+<script src="register.js"></script>
+</body>
+</html>
+
